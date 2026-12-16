@@ -1367,7 +1367,47 @@ transform: none;
     margin-top: 10px;
 }
 
+#playButton {
+    display: block;
+    width: 22px;
+    height: 22px;
+    margin: 5px 0 4px;
+    border: 1px solid #111;
+    border-radius: 50%;
+    background: #fff;
+    color: #111;
+    font-size: 9px;
+    cursor: pointer;
+    pointer-events: auto; /* el cuadro tiene los clics desactivados */
+}
 
+
+#trackWindow {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    width: min(260px, calc(100% - 32px));
+    padding: 14px 34px 14px 14px;
+    border: 1px solid #111;
+    background: #fff;
+    color: #000;
+    font-family: monospace;
+    font-size: 11px;
+    line-height: 1.4;
+    z-index: 1000;
+}
+
+#closeTrack {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    border: 0;
+    background: none;
+    color: #000;
+    font-size: 16px;
+    cursor: pointer;
+}
 
 </style>
 
@@ -1525,17 +1565,12 @@ transform: none;
 
     <!-- CUADRO DE TEXTO -->
 
-    <div class="bottom-writing">
-
-        <div class="bottom-writing-text">
-
-           𝓮𝓵 𝓪𝓶𝓸𝓻 𝓼𝓮 𝓽𝓻𝓪𝓷𝓼𝓯𝓸𝓻𝓶𝓪..
-
-
-        
-        </div>
-
+<div class="bottom-writing">
+    <div class="bottom-writing-text">
+        𝓮𝓵 𝓪𝓶𝓸𝓻 𝓼𝓮 𝓽𝓻𝓪𝓷𝓼𝓯𝓸𝓻𝓶𝓪..
+        <button type="button" id="playButton" aria-label="Reproducir">▶&#xFE0E;</button>
     </div>
+</div>
 
 
 </section>
@@ -1945,6 +1980,47 @@ form.addEventListener("submit", async (event) => {
 
 </script>
 
+<div id="trackWindow" hidden>
+    <button type="button" id="closeTrack" aria-label="Cerrar">×</button>
+    <strong>Lascia ch'io pianga (Prologue)</strong><br>
+    Kristian Eldnes Andersen · Lars von Trier
+</div>
+
+<audio id="bgMusic" src="./audio/lascia.mp3" autoplay loop preload="auto"></audio>
+
+<script>
+(function () {
+    const music = document.getElementById('bgMusic');
+    const button = document.getElementById('playButton');
+    const windowBox = document.getElementById('trackWindow');
+    const closeButton = document.getElementById('closeTrack');
+    const events = ['click', 'touchend', 'keydown'];
+
+    music.volume = 0.6;
+
+    function removeListeners() {
+        events.forEach(e => document.removeEventListener(e, startMusic, true));
+    }
+
+    function startMusic() {
+        music.play().then(removeListeners).catch(() => {});
+    }
+
+    button.addEventListener('click', () => {
+        windowBox.hidden = false;
+        startMusic();
+    });
+
+    closeButton.addEventListener('click', () => {
+        windowBox.hidden = true;
+    });
+
+    events.forEach(e => document.addEventListener(e, startMusic, true));
+    startMusic();
+})();
+
+
+</script>
 </body>
 
 </html>
