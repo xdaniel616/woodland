@@ -1,0 +1,1445 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+
+    background: #ffffff;
+    color: #080808;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   POSTER
+========================================================= */
+
+.poster {
+    position: relative;
+
+    width: 470px;
+    min-height: 100vh;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+    filter: blur(0.7px);
+}
+
+
+/* =========================================================
+   TOP
+========================================================= */
+
+.top {
+    position: relative;
+
+    width: 470px;
+    height: 240px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   LEFT IMAGE
+========================================================= */
+
+.left-image {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 40px;
+    height: 240px;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border-right: 1px solid #111111;
+
+    z-index: 20;
+}
+
+.left-image img {
+    display: block;
+
+    width: 40px;
+    height: 240px;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   VERTICAL TEXT COLUMNS
+========================================================= */
+
+.vertical-column {
+    position: absolute;
+
+    top: 0;
+
+    width: 40px;
+    height: 240px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border-right: 1px solid #111111;
+
+    overflow: hidden;
+
+    z-index: 25;
+}
+
+.vertical-column.communication {
+    left: 40px;
+}
+
+.vertical-column.special {
+    left: 80px;
+}
+
+.vertical-text {
+    display: block;
+
+    color: #111111;
+
+    font-family:
+        "Arial Narrow",
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    font-size: 50px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    letter-spacing: -1.5px;
+
+    white-space: nowrap;
+
+    text-align: center;
+
+    transform:
+        rotate(92deg)
+        scaleX(0.75);
+
+    transform-origin: center;
+}
+
+
+/* =========================================================
+   PHOTOS
+========================================================= */
+
+.photo {
+    position: absolute;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    z-index: 10;
+}
+
+.photo img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   IMAGE 1
+========================================================= */
+
+.image-1 {
+    left: 120px;
+    top: 0;
+
+    width: 220px;
+    height: 70px;
+}
+
+.image-1 img {
+    width: 220px;
+    height: 70px;
+}
+
+
+/* =========================================================
+   IMAGE 6
+========================================================= */
+
+.image-6 {
+    left: 340px;
+    top: 0;
+
+    width: 130px;
+    height: 70px;
+}
+
+.image-6 img {
+    width: 130px;
+    height: 70px;
+}
+
+
+/* =========================================================
+   IMAGE 4
+========================================================= */
+
+.image-4 {
+    left: 120px;
+    top: 170px;
+
+    width: 120px;
+    height: 70px;
+}
+
+.image-4 img {
+    width: 130px;
+    height: 70px;
+}
+
+
+/* =========================================================
+   IMAGE 5
+========================================================= */
+
+.image-5 {
+    left: 250px;
+    top: 170px;
+
+    width: 107px;
+    height: 70px;
+}
+
+.image-5 img {
+    width: 107px;
+    height: 70px;
+}
+
+
+/* =========================================================
+   MARKERS
+========================================================= */
+
+.marker {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 28px;
+    height: 28px;
+
+    background: #ffffff;
+
+    border: 1px solid #000000;
+
+    z-index: 100;
+}
+
+.marker-number {
+    position: absolute;
+
+    top: 2px;
+    left: 2px;
+
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #000000;
+
+    border-radius: 50%;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    line-height: 1;
+
+    z-index: 101;
+}
+
+
+/* =========================================================
+   COMMUNICATION GRID
+========================================================= */
+
+.communication-grid {
+    position: absolute;
+
+    left: 120px;
+    top: 70px;
+
+    width: 350px;
+    height: 100px;
+
+    border: 1px solid #111111;
+
+    z-index: 30;
+
+    pointer-events: none;
+}
+
+.communication-grid .horizontal-line-1 {
+    position: absolute;
+
+    left: 0;
+    top: 34px;
+
+    width: 350px;
+    height: 1px;
+
+    background: #111111;
+}
+
+.communication-grid .horizontal-line-2 {
+    position: absolute;
+
+    left: 0;
+    top: 69px;
+
+    width: 237px;
+    height: 1px;
+
+    background: #111111;
+}
+
+
+/* =========================================================
+   COMMUNICATION TEXT
+========================================================= */
+
+.communication-text {
+    position: absolute;
+
+    left: 120px;
+    top: 70px;
+
+    width: 350px;
+    height: 100px;
+
+    z-index: 35;
+
+    pointer-events: none;
+}
+
+.communication-title {
+    position: absolute;
+
+    left: 8px;
+    top: 7px;
+
+    width: 334px;
+    height: 27px;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    letter-spacing: -1.3px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+}
+
+.communication-title strong {
+    font-weight: 400;
+}
+
+.communication-sub {
+    position: absolute;
+
+    left: 8px;
+    top: 39px;
+
+    width: 330px;
+    height: 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    font-size: 26px;
+
+    line-height: 1.05;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+}
+
+.communication-small {
+    position: absolute;
+
+    left: 8px;
+    top: 73px;
+
+    width: 330px;
+    height: 23px;
+
+    display: flex;
+
+    align-items: center;
+
+    font-size: 24px;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   BOTTOM GRID
+========================================================= */
+
+.bottom-grid {
+    position: absolute;
+
+    left: 120px;
+    top: 170px;
+
+    width: 350px;
+    height: 70px;
+
+    border: 1px solid #111111;
+
+    z-index: 30;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   CUADRO DE TEXTO
+========================================================= */
+
+.bottom-writing {
+    position: absolute;
+
+    left: 356px;
+    top: 140px;
+
+    width: 114px;
+    height: 100px;
+
+    background: #ffffff;
+
+    border: 1px solid #111111;
+
+    z-index: 80;
+
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+.bottom-writing-text {
+    width: 100%;
+    height: 100%;
+
+    padding: 6px 5px;
+
+    color: #111111;
+
+    background: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 11px;
+
+    line-height: 1.1;
+
+    font-weight: 400;
+
+    white-space: normal;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   RUSSIAN / ARTIST TALK
+========================================================= */
+
+.russian {
+    position: relative;
+
+    height: 402px;
+
+    overflow: hidden;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   FONDO ROSADO MUY SUTIL
+========================================================= */
+
+.russian::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 62% 18%,
+            rgba(175, 100, 100, .25),
+            rgba(255, 255, 255, .08) 35%,
+            transparent 62%
+        );
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+
+/* =========================================================
+   INFO SUPERIOR
+========================================================= */
+
+.info {
+    position: absolute;
+
+    left: 8px;
+    top: 4px;
+
+    width: 365px;
+
+    font-size: 10px;
+
+    line-height: 1.03;
+
+    z-index: 15;
+}
+
+.info strong {
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   18:00
+========================================================= */
+
+.artist-time {
+    position: absolute;
+    top: 85px;
+    left: 20px;
+
+    font-family: "Bodoni MT", "Didot", "Times New Roman", serif;
+    font-size: 80px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: .8;
+    letter-spacing: -4px;
+    color: #000;
+
+    transform: skewX(-8deg);
+
+    z-index: 12;
+}
+
+/* =========================================================
+   ARTIST TALK
+========================================================= */
+
+.artist {
+    position: absolute;
+
+    top: 68px;
+    left: 153px;
+
+    font-family:
+        "Times New Roman",
+        Times,
+        serif;
+
+    font-size: 45px;
+
+    font-style: italic;
+
+    font-weight: 400;
+
+    line-height: .85;
+
+    letter-spacing: -3.5px;
+
+    white-space: nowrap;
+
+    z-index: 18;
+}
+
+
+/* =========================================================
+   FOTO REAL DE LA BOCA
+========================================================= */
+
+.big-mouth {
+    position: absolute;
+
+    top: 2px;
+    left: 225px;
+
+    width: 245px;
+    height: 196px;
+
+    overflow: hidden;
+
+    opacity: .62;
+
+    
+
+    z-index: 5;
+
+    border-radius: 0;
+}
+
+.big-mouth img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center 50%;
+
+    filter:
+        saturate(.82)
+        contrast(.88)
+        brightness(1.08);
+}
+
+
+/* =========================================================
+   2010 LATERAL
+========================================================= */
+
+.side-type {
+    position: absolute;
+
+    left: -8px;
+    top: 150px;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 29px;
+
+    line-height: 1;
+
+    writing-mode: vertical-rl;
+
+    transform: rotate(180deg);
+
+    letter-spacing: -3px;
+
+    opacity: .9;
+
+    z-index: 12;
+}
+
+
+/* =========================================================
+   SPECIAL QUEST LATERAL
+========================================================= */
+
+.side-type-right {
+    position: absolute;
+
+    right: -4px;
+    top: 305px;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 20px;
+
+    line-height: 1;
+
+    writing-mode: vertical-rl;
+
+    letter-spacing: -2px;
+
+    z-index: 20;
+}
+
+
+/* =========================================================
+   TEXTO RUSO PRINCIPAL
+========================================================= */
+
+.russian-main {
+    position: absolute;
+
+    left: 20px;
+    top: 149px;
+
+    width: 405px;
+
+    font-family:
+        "Arial Narrow",
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    font-size: 62px;
+
+    font-weight: 300;
+
+    font-style: italic;
+
+    line-height: .91;
+
+    letter-spacing: 1px;
+
+    transform: skewX(-19deg) scaleX(1.05);
+    transform-origin: left center;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   CADA LÍNEA CONTROLADA INDIVIDUALMENTE
+========================================================= */
+
+.russian-main div {
+    height: 48px;
+
+    line-height: .91;
+
+    white-space: nowrap;
+
+    transform-origin: left center;
+}
+
+.russian-main div:nth-child(1) {
+    transform: scaleX(.93);
+
+    margin-left: 0;
+}
+
+.russian-main div:nth-child(2) {
+    transform: scaleX(.96);
+
+    margin-left: 0;
+}
+
+.russian-main div:nth-child(3) {
+    transform: scaleX(.94);
+
+    margin-left: 0;
+}
+
+.russian-main div:nth-child(4) {
+    transform: scaleX(.96);
+
+    margin-left: 0;
+}
+
+
+/* =========================================================
+   STICKER
+========================================================= */
+
+.sticker {
+    position: absolute;
+
+    right: 2px;
+    bottom: 45px;
+
+    width: 88px;
+    height: 31px;
+
+    padding: 2px;
+
+  
+
+    border-radius: 4px;
+
+
+    font-size: 9px;
+
+    line-height: 1;
+
+    z-index: 20;
+}
+
+.sticker strong {
+    display: block;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   PARTY
+========================================================= */
+
+.party {
+    position: absolute;
+
+    bottom: -2px;
+    left: 82px;
+
+    height: 67px;
+
+    white-space: nowrap;
+
+    z-index: 20;
+}
+
+.party-time {
+    display: inline-block;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 58px;
+
+    font-style: italic;
+
+    font-weight: 700;
+
+    line-height: .8;
+
+    letter-spacing: -5px;
+
+    vertical-align: bottom;
+}
+
+.party-word {
+    display: inline-block;
+
+    font-family:
+        "Times New Roman",
+        Times,
+        serif;
+
+    font-size: 54px;
+
+    font-weight: 400;
+
+    line-height: .8;
+
+    letter-spacing: -4px;
+
+    margin-left: 7px;
+
+    vertical-align: bottom;
+}
+
+
+/* =========================================================
+   BOTTOM ART
+   — MISMA BASE ORIGINAL, PERO MÁS PARECIDA
+     A LA REFERENCIA
+========================================================= */
+
+.bottom-art {
+    position: relative;
+
+    height: 180px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, .32),
+            rgba(255, 255, 255, .32)
+        ),
+        repeating-linear-gradient(
+            0deg,
+            #d5d5d5 0px,
+            #ededed 2px,
+            #fafafa 4px,
+            #dcdcdc 5px,
+            #f5f5f5 8px
+        );
+
+    filter: grayscale(1);
+
+    border-top: 1px solid #777;
+}
+
+
+/* =========================================================
+   DIBUJO ABSTRACTO DE FONDO
+========================================================= */
+
+.bottom-art::before {
+    content: "";
+
+    position: absolute;
+
+    left: 20px;
+    top: 5px;
+
+    width: 420px;
+    height: 125px;
+
+    background:
+
+        /* líneas curvas */
+        radial-gradient(
+            ellipse at 28% 48%,
+            transparent 0 34%,
+            rgba(30,30,30,.65) 35%,
+            transparent 36%
+        ),
+
+        radial-gradient(
+            ellipse at 55% 55%,
+            transparent 0 37%,
+            rgba(30,30,30,.48) 38%,
+            transparent 39%
+        ),
+
+        /* diagonales */
+        linear-gradient(
+            115deg,
+            transparent 0 32%,
+            rgba(20,20,20,.65) 32.3% 32.8%,
+            transparent 33.2% 48%,
+            rgba(20,20,20,.5) 48.3% 48.8%,
+            transparent 49%
+        ),
+
+        linear-gradient(
+            72deg,
+            transparent 0 44%,
+            rgba(30,30,30,.55) 44.3% 44.8%,
+            transparent 45%
+        );
+
+    transform:
+        rotate(-5deg)
+        skewX(-5deg);
+
+    opacity: .75;
+
+    z-index: 1;
+}
+
+
+/* =========================================================
+   ELEMENTOS DECORATIVOS RUSOS
+========================================================= */
+
+.bottom-art .cyrillic-1,
+.bottom-art .cyrillic-2,
+.bottom-art .cyrillic-3,
+.bottom-art .cyrillic-4 {
+    position: absolute;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    color: #111111;
+
+    white-space: nowrap;
+
+    z-index: 4;
+}
+
+
+/* pequeño texto superior */
+
+.bottom-art .cyrillic-1 {
+    left: 8px;
+    top: 5px;
+
+    font-size: 13px;
+
+    letter-spacing: 1px;
+
+    transform: rotate(-2deg);
+
+    opacity: .85;
+}
+
+
+/* texto central */
+
+.bottom-art .cyrillic-2 {
+    left: 115px;
+    top: 17px;
+
+    font-family:
+        "Arial Narrow",
+        Arial,
+        sans-serif;
+
+    font-size: 20px;
+
+    font-style: italic;
+
+    letter-spacing: -1px;
+
+    transform: rotate(-4deg) skewX(-10deg);
+
+    opacity: .72;
+}
+
+
+/* texto derecho */
+
+.bottom-art .cyrillic-3 {
+    right: 12px;
+    top: 9px;
+
+    font-size: 15px;
+
+    letter-spacing: -1px;
+
+    transform: rotate(3deg);
+
+    opacity: .7;
+}
+
+
+/* texto vertical */
+
+.bottom-art .cyrillic-4 {
+    right: 0;
+    top: 55px;
+
+    font-family:
+        "Arial Narrow",
+        Arial,
+        sans-serif;
+
+    font-size: 12px;
+
+    writing-mode: vertical-rl;
+
+    letter-spacing: 1px;
+
+    opacity: .8;
+}
+
+
+/* =========================================================
+   LETRAS GRANDES DE CONTORNO
+========================================================= */
+
+.bottom-art .giant-letter {
+    position: absolute;
+
+    font-family:
+        "Times New Roman",
+        Georgia,
+        serif;
+
+    font-size: 118px;
+
+    font-weight: 400;
+
+    line-height: .72;
+
+    color: transparent;
+
+    -webkit-text-stroke: 1.1px #111111;
+
+    letter-spacing: -12px;
+
+    z-index: 6;
+
+    opacity: .96;
+}
+
+
+/* primera letra */
+
+.bottom-art .letter-p {
+    left: -7px;
+    bottom: -8px;
+
+    transform:
+        scaleX(.88)
+        rotate(-1deg);
+}
+
+
+/* segunda */
+
+.bottom-art .letter-r {
+    left: 77px;
+    bottom: -8px;
+
+    transform:
+        scaleX(.88)
+        rotate(1deg);
+}
+
+
+/* tercera */
+
+.bottom-art .letter-o {
+    left: 157px;
+    bottom: -10px;
+
+    transform:
+        scaleX(.91)
+        rotate(-1deg);
+}
+
+
+/* cuarta */
+
+.bottom-art .letter-b {
+    left: 242px;
+    bottom: -8px;
+
+    transform:
+        scaleX(.86)
+        rotate(1deg);
+}
+
+
+/* quinta */
+
+.bottom-art .letter-u {
+    left: 325px;
+    bottom: -8px;
+
+    transform:
+        scaleX(.9)
+        rotate(-1deg);
+}
+
+
+/* =========================================================
+   LÍNEAS MANUALES SOBRE LAS LETRAS
+========================================================= */
+
+.bottom-art .sketch-line-1,
+.bottom-art .sketch-line-2,
+.bottom-art .sketch-line-3 {
+    position: absolute;
+
+    height: 1px;
+
+    background: #111111;
+
+    z-index: 8;
+
+    opacity: .7;
+}
+
+.bottom-art .sketch-line-1 {
+    left: 42px;
+    top: 28px;
+
+    width: 180px;
+
+    transform: rotate(-11deg);
+}
+
+.bottom-art .sketch-line-2 {
+    left: 255px;
+    top: 38px;
+
+    width: 150px;
+
+    transform: rotate(7deg);
+}
+
+.bottom-art .sketch-line-3 {
+    left: 70px;
+    top: 71px;
+
+    width: 280px;
+
+    transform: rotate(-3deg);
+}
+
+
+/* =========================================================
+   PEQUEÑOS SÍMBOLOS
+========================================================= */
+
+.bottom-art .symbol {
+    position: absolute;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 18px;
+
+    color: #111111;
+
+    z-index: 9;
+
+    opacity: .75;
+}
+
+.bottom-art .symbol-a {
+    left: 30px;
+    top: 36px;
+
+    transform: rotate(-12deg);
+}
+
+.bottom-art .symbol-b {
+    left: 285px;
+    top: 12px;
+
+    transform: rotate(9deg);
+}
+
+.bottom-art .symbol-c {
+    right: 25px;
+    top: 83px;
+
+    font-size: 14px;
+
+    transform: rotate(-8deg);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+
+/* RESPONSIVE: conservar el diseño original */
+@media (max-width: 500px) {
+    html,
+    body {
+        width: 100%;
+        min-height: 100%;
+        overflow-x: hidden;
+    }
+
+    body {
+        display: block;
+    }
+
+    .poster {
+         position: relative;
+        width: 470px;
+        min-height: 100vh;
+        margin: 0 auto;
+        transform-origin: top left;
+        
+    }
+
+    .top {
+        width: 470px;
+    }
+}
+
+
+
+/* VENTANA DE MENSAJES */
+#messageModal {
+    width: min(340px, calc(100% - 32px));
+    margin: auto;
+    padding: 22px;
+    position: fixed;
+inset: 0;
+margin: auto;
+transform: none;
+    border: 1px solid #111;
+    border-radius: 0;
+    background: #fff;
+    color: #000;
+    font-family: monospace;
+}
+
+#messageModal::backdrop {
+    background: rgba(0, 0, 0, .55);
+}
+
+#messageModal h2 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 16px;
+}
+
+#messageModal textarea {
+    width: 100%;
+    height: 115px;
+    resize: vertical;
+    padding: 10px;
+    border: 1px solid #111;
+    border-radius: 0;
+    font-family: monospace;
+    font-size: 16px;
+    outline: none;
+}
+
+#messageModal .modal-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+#messageModal button {
+    padding: 7px 14px;
+    border: 1px solid #111;
+    border-radius: 0;
+    background: #fff;
+    color: #000;
+    font-family: monospace;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+#messageModal button:hover {
+    background: #000;
+    color: #fff;
+}
+
+#messageStatus {
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+#playButton {
+    display: block;
+    width: 37px;
+    height: 37px;
+    margin: 16px auto 0;
+    border: 1px solid #111;
+    border-radius: 50%;
+    background: #fff;
+    color: #111;
+    font-size: 17px;
+    cursor: pointer;
+    pointer-events: auto; /* el cuadro tiene los clics desactivados */
+}
+
+
+#trackWindow {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    width: min(260px, calc(100% - 32px));
+    padding: 14px 34px 14px 14px;
+    border: 1px solid #111;
+    background: #fff;
+    color: #000;
+    font-family: monospace;
+    font-size: 11px;
+    line-height: 1.4;
+    z-index: 1000;
+}
+
+#closeTrack {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    border: 0;
+    background: none;
+    color: #000;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Estilos que antes estaban en atributos style="" */
+.artist {
+    position: absolute;
+    top: 20px;
+    left: 200px;
+    z-index: 9999;
+    font-size: 24px;
+    line-height: 1.4;
+    color: #000;
+}
+
+.sticker img {
+    position: absolute;
+    width: 115px;
+    height: 125px;
+    transform: rotate(50deg);
+    opacity: 0.2;
+    object-fit: contain;
+    right: 58px;
+    bottom: -81px;
+    pointer-events: none;
+    z-index: 99999;
+}
+
+#openMessageModal {
+    position: absolute;
+    bottom: -28px;
+    right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 8px;
+    font-size: 8px;
+    color: #000;
+    text-decoration: none;
+    font-family: monospace;
+    letter-spacing: 1px;
+    background: #fff;
+    border: 1px solid #000;
+    white-space: nowrap;
+    z-index: 99999;
+    cursor: pointer;
+    box-sizing: border-box;
+}
